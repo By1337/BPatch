@@ -1,6 +1,6 @@
 # BPatch
 
-Упаковка нескольких версий JAR в базовый архив и патчи с изменёнными файлами. Java 16, Maven 3.9+.
+Упаковка нескольких версий JAR в базовый архив и патчи с изменёнными файлами. Java 16.
 
 ## Модули
 
@@ -9,6 +9,8 @@
 - `bpatch-runtime` — чтение и распаковка патчей без внешних зависимостей. Для приложения достаточно этого модуля.
 
 ## Сборка
+
+Для сборки и запуска плагина версии `1.0.1` подходит Maven 3.8.7 и новее.
 
 ```sh
 mvn clean install
@@ -20,7 +22,7 @@ mvn clean install
 <plugin>
     <groupId>dev.by1337.bpatch</groupId>
     <artifactId>bpatch-maven-plugin</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <executions>
         <execution>
             <goals><goal>pack</goal></goals>
@@ -73,7 +75,7 @@ mvn clean install
 <dependency>
     <groupId>dev.by1337.bpatch</groupId>
     <artifactId>bpatch-runtime</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
 </dependency>
 ```
 
@@ -89,8 +91,8 @@ try (PatchArchive archive = PatchArchive.open(Path.of("bridges.zip"))) {
 ## CLI
 
 ```sh
-java -jar bpatch-runtime/target/bpatch-runtime-1.0.0.jar list bridges.zip
-java -jar bpatch-runtime/target/bpatch-runtime-1.0.0.jar unpack bridges.zip 1.1 bridge.jar
+java -jar bpatch-runtime/target/bpatch-runtime-1.0.1.jar list bridges.zip
+java -jar bpatch-runtime/target/bpatch-runtime-1.0.1.jar unpack bridges.zip 1.1 bridge.jar
 ```
 
 ## Формат

@@ -4,13 +4,13 @@
     <parent>
         <groupId>dev.by1337.bpatch</groupId>
         <artifactId>bpatch-parent</artifactId>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
     </parent>
     <artifactId>bpatch-maven-plugin</artifactId>
     <packaging>maven-plugin</packaging>
     <name>BPatch Maven Plugin</name>
     <prerequisites>
-        <maven>3.9.0</maven>
+        <maven>${maven.version}</maven>
     </prerequisites>
     <dependencies>
         <dependency>
